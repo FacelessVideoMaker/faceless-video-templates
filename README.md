@@ -2,7 +2,7 @@
 
 Free, copy-paste recipes for the faceless AI video formats broken down on Instagram [@faceless.recipes](https://www.instagram.com/faceless.recipes/).
 
-**Find the reel you watched:** match the picture or the name below, then tap the guide. Each guide has the exact prompts, the tools and settings, what it cost, and fixes for common problems.
+**Find the reel you watched:** match the picture or the name below, then tap the guide. Each guide includes copy-paste prompts and setup instructions. Some also include costs and troubleshooting.
 
 | # | Reel | What it looks like | Guide |
 |---|---|---|---|
@@ -22,6 +22,8 @@ Free, copy-paste recipes for the faceless AI video formats broken down on Instag
 | 14 | <img src="14-giant-fruit-house-ai/cover.jpg" width="120" alt="Giant fruit-house AI builds cover"> | **Giant fruit-house AI builds**<br>A giant fruit lands in water, a doorway is cut in the skin, and a cozy interior glows inside | [Open guide 14](14-giant-fruit-house-ai/README.md) |
 | 15 | <img src="15-8-faceless-channel-styles/cover.jpg" width="120" alt="8 faceless channel styles carousel cover"> | **8 Faceless Channel Styles**<br>Eight distinct scenes in eight faceless YouTube styles (3D cartoon, claymation, lo-fi anime, dark doc, paper, pixel, infographic, cinematic), as an animated carousel. Comment GUIDE for all 8 prompts | [Open guide 15](15-8-faceless-channel-styles/README.md) |
 | 16 | <img src="16-gta6-20-styles/cover.jpg" width="120" alt="1 GTA 6 prompt, 20 styles cover"> | **1 GTA 6 Prompt, 20 Styles**<br>One Vice City-style beachfront scene redrawn in 20 art styles. Same prompt, just swap the style. Comment GTA for all 20 prompts | [Open guide 16](16-gta6-20-styles/README.md) |
+| 17 | <img src="17-opus-vs-astra-snake-to-whale/cover.jpg" width="120" alt="Claude Opus 5.5 vs. GPT Astra 6.2 snake-to-whale comparison cover"> | **Claude Opus 5.5 vs. GPT Astra 6.2**<br>Two prompts take the same sequence from an emerald snake to a flying swan and an underwater whale. Comment WHALE for both prompts | [Open guide 17](17-opus-vs-astra-snake-to-whale/README.md) |
+| 18 | <img src="18-gta-in-dubai/cover.jpg" width="120" alt="GTA in Dubai jetpack reel cover"> | **Put yourself in GTA in Dubai**<br>Use one photo to star in a 21-second mission ending with a jetpack flight through the Dubai Frame. Comment FACELESS for the prompt | [Open guide 18](18-gta-in-dubai/README.md) |
 
 ## Good to know
 - These are **our rebuilds** of public formats, not the original creators' confirmed workflows.
